@@ -2,7 +2,7 @@ export default function TermsPage() {
   return (
     <div className="container-academy py-16 max-w-2xl prose-sm">
       <h1 className="font-serif text-3xl text-ink mb-2">Terms &amp; Conditions</h1>
-      <p className="text-xs text-ink/50 mb-10">Last updated: [add the date you publish this]</p>
+      <p className="text-xs text-ink/50 mb-10">Last updated: November 2026</p>
 
       <div className="space-y-6 text-sm text-ink/80 leading-relaxed">
         <div>
@@ -34,9 +34,9 @@ export default function TermsPage() {
         <div>
           <h2 className="font-serif text-lg text-ink mb-2">4. Refunds</h2>
           <p>
-            {/* TODO Saima: replace this with your actual refund policy */}
-            [Add your refund policy here — for example, whether refunds are available before a
-            certain number of lessons are completed, and how a student can request one.]
+            Course fees are paid before access is granted. If you have a problem with a payment, or
+            would like to ask about a refund, please contact us through the Contact page. Each request
+            is reviewed individually.
           </p>
         </div>
 
@@ -56,11 +56,6 @@ export default function TermsPage() {
             change means you accept the updated terms.
           </p>
         </div>
-
-        <p className="text-xs text-ink/40 border-t border-academy-100 pt-4">
-          This page is a general starting template and not legal advice. Have it reviewed by a
-          professional before publishing, particularly the refund policy in section 4.
-        </p>
       </div>
     </div>
   );

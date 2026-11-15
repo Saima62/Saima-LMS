@@ -19,7 +19,9 @@ export default async function CoursesPage() {
         {courses && courses.length > 0 ? (
           courses.map((c) => <CourseCard key={c.slug} course={c} />)
         ) : (
-          <p className="text-ink/60 text-sm">No courses published yet.</p>
+          <p className="text-ink/60 text-sm">
+            Our courses are being updated. Please check back soon, or contact us from the Contact page to ask about enrolling.
+          </p>
         )}
       </div>
     </div>

@@ -68,7 +68,11 @@ export default async function HomePage() {
             courses.map((c) => <CourseCard key={c.slug} course={c} />)
           ) : (
             <p className="text-ink/60 text-sm">
-              No published courses yet — add your first one from the Admin Dashboard.
+              Our courses are being updated. Please check back soon, or{' '}
+              <Link href="/contact" className="underline">
+                contact us
+              </Link>{' '}
+              to ask about enrolling.
             </p>
           )}
         </div>

@@ -2,7 +2,7 @@ export default function PrivacyPage() {
   return (
     <div className="container-academy py-16 max-w-2xl prose-sm">
       <h1 className="font-serif text-3xl text-ink mb-2">Privacy Policy</h1>
-      <p className="text-xs text-ink/50 mb-10">Last updated: [add the date you publish this]</p>
+      <p className="text-xs text-ink/50 mb-10">Last updated: November 2026</p>
 
       <div className="space-y-6 text-sm text-ink/80 leading-relaxed">
         <p>
@@ -51,13 +51,6 @@ export default function PrivacyPage() {
           <h2 className="font-serif text-lg text-ink mb-2">Contact</h2>
           <p>Questions about this policy can be sent through the Contact page.</p>
         </div>
-
-        <p className="text-xs text-ink/40 border-t border-academy-100 pt-4">
-          This page is a general starting template and not legal advice. Before publishing,
-          have it reviewed against the data-protection laws that apply to you and your
-          students (for example, Pakistan's Personal Data Protection framework and any law
-          that applies where your students are based).
-        </p>
       </div>
     </div>
   );
