@@ -1,0 +1,66 @@
+/* Landing sections. Colours use your brand variable if you have --brand, otherwise indigo. */
+.section { padding: 40px 16px; background: #fff; }
+.sectionAlt { padding: 40px 16px; background: #f8fafc; }
+.band { padding: 40px 16px; background: linear-gradient(135deg, #eef2ff 0%, #fdf2f8 100%); text-align: center; }
+.inner { max-width: 1040px; margin: 0 auto; }
+.h2 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 12px; text-align: center; color: #1e293b; }
+@media (min-width: 640px) { .h2 { font-size: 2rem; } }
+.h3 { font-size: 1.15rem; margin: 0 0 6px; color: #1e293b; }
+.lead { max-width: 640px; margin: 0 auto 20px; color: #475569; font-size: 1.05rem; }
+.p { margin: 0 0 10px; color: #475569; line-height: 1.6; }
+
+.iconRow { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin: 0 0 24px; padding: 0; }
+.iconItem { display: flex; flex-direction: column; align-items: center; gap: 4px; width: 92px; font-size: 0.85rem; font-weight: 700; color: #334155; }
+
+.quizButton {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 52px; padding: 12px 26px;
+  font-size: 1.1rem; font-weight: 800; color: #fff; text-decoration: none; border-radius: 999px;
+  background: linear-gradient(90deg, #f97316, #ec4899); box-shadow: 0 8px 20px rgba(236, 72, 153, 0.3);
+  transition: transform 0.12s ease;
+}
+.quizButton:hover { transform: translateY(-2px); }
+.quizButton:focus-visible, .pBtn:focus-visible { outline: 3px solid #1e293b; outline-offset: 3px; }
+
+.grid { display: grid; gap: 16px; grid-template-columns: 1fr; margin-top: 20px; }
+@media (min-width: 640px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 960px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+.card { padding: 20px; background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05); }
+.cardIcon { font-size: 2rem; margin-bottom: 8px; }
+
+.review { margin: 0; padding: 20px; background: #fff; border-radius: 18px; border: 1px solid #e2e8f0; }
+.starsRow { color: #f59e0b; letter-spacing: 2px; margin-bottom: 6px; }
+.quote { margin: 0 0 10px; color: #334155; line-height: 1.6; }
+.caption { font-weight: 700; color: #475569; font-size: 0.95rem; }
+
+.teacher { display: grid; gap: 20px; align-items: center; margin-top: 16px; }
+@media (min-width: 720px) { .teacher { grid-template-columns: 160px 1fr; } }
+.avatar { width: 140px; height: 140px; border-radius: 50%; object-fit: cover; margin: 0 auto; border: 4px solid #c7d2fe; }
+.avatarInitial {
+  width: 140px; height: 140px; border-radius: 50%; margin: 0 auto; display: flex; align-items: center; justify-content: center;
+  font-size: 3.4rem; font-weight: 800; color: #fff; background: linear-gradient(135deg, #7c3aed, #ec4899);
+}
+.teacherText { text-align: center; }
+@media (min-width: 720px) { .teacherText { text-align: left; } }
+
+.badges { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 12px 0; justify-content: center; }
+@media (min-width: 720px) { .badges { justify-content: flex-start; } }
+.badge, .badgeSmall {
+  display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; font-weight: 700;
+  background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; padding: 6px 12px; font-size: 0.9rem;
+}
+.badgeSmall { padding: 4px 10px; font-size: 0.8rem; }
+
+.profileButtons { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 8px; }
+@media (min-width: 720px) { .profileButtons { justify-content: flex-start; } }
+.pBtn {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 10px 20px;
+  border-radius: 999px; font-weight: 800; text-decoration: none; color: #fff; font-size: 1rem;
+}
+.upwork { background: #14a800; }
+.fiverr { background: #1dbf73; }
+.cta { background: linear-gradient(90deg, #7c3aed, #4f46e5); }
+.ctaRow { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 12px; }
+
+.footerBlock { padding: 12px 0; text-align: center; }
+.footerTitle { display: block; margin-bottom: 6px; }
+.footerLinks a { font-weight: 700; text-decoration: underline; color: inherit; }
