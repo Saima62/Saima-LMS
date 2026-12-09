@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { createClient } from '@/lib/supabase/server';
 import CourseCard from '@/components/CourseCard';
+import HomeExtras, { TryFreeQuizButton } from "../components/home/HomeExtras";
 
 export default async function HomePage() {
   const supabase = await createClient();
@@ -92,3 +93,4 @@ export default async function HomePage() {
     </div>
   );
 }
+<HomeExtras />
